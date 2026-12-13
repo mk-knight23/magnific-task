@@ -1,3 +1,5 @@
+![magnific-task — project banner](assets/banner.svg)
+
 # Magnific
 
 Magnific is a highly resilient, production-grade creative automation pipeline. It takes character reference images and a story idea, and orchestrates a multimodal AI pipeline to generate structured cinematic scene descriptions, high-quality preview images, and ultimately, animated video clips. 
